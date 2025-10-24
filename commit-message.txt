@@ -1,0 +1,17 @@
+Initial commit - Intelligent LRT Management System
+
+Features:
+- User, Admin, and Super Admin dashboards
+- Train tracking with live GPS
+- Train management (CRUD operations)
+- Chatbot integration
+- Gmail OAuth authentication
+- Network error handling with mock data
+- Comprehensive documentation
+
+Documentation included:
+- Setup guides for Google Cloud OAuth
+- Database connection guides
+- Train tracking fixes
+- Chatbot implementation docs
+- Quick reference guides
